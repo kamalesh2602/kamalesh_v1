@@ -180,63 +180,6 @@ export const projects = [
   },
 
   {
-    title: "Diamond Price Prediction",
-    slug: "diamond-price-prediction",
-
-    shortDescription:
-      "Machine learning system for diamond price prediction.",
-
-    overview:
-      "An end-to-end machine learning project that predicts diamond prices using multiple regression models and deploys predictions through a Streamlit application.",
-
-    problem:
-      "Estimating diamond prices manually can be difficult due to multiple influencing features and market variations.",
-
-    solution:
-      "Built and compared Linear Regression, Ridge Regression, and Lasso Regression models, selecting Ridge Regression as the best-performing model.",
-
-    features: [
-      "Exploratory Data Analysis",
-      "Data preprocessing",
-      "Feature engineering",
-      "Model comparison",
-      "Performance evaluation",
-      "Streamlit deployment",
-    ],
-
-    challenges: [
-      "Feature selection",
-      "Data preprocessing",
-      "Model comparison",
-      "Preventing overfitting",
-    ],
-
-    learnings: [
-      "Regression algorithms",
-      "Model evaluation metrics",
-      "Feature engineering",
-      "Data preprocessing",
-      "ML deployment with Streamlit",
-    ],
-
-    tech: [
-      "Python",
-      "Pandas",
-      "Scikit-Learn",
-      "Streamlit",
-    ],
-
-    screenshots: ["/projects/diamond/diamond.png","/projects/diamond/eda.png","/projects/diamond/model.png"],
-
-    image: "/projects/diamond/diamond.png",
-
-    github: "https://github.com/kamalesh2602/Diamond-price-prediction",
-    live: "https://diamond-price-prediction-tcbh8p7t8xax3jn4ugquhe.streamlit.app/",
-
-    featured: false,
-  },
-
-  {
     title: "WellNest",
     slug: "wellnest",
 
@@ -289,67 +232,6 @@ export const projects = [
     featured: false,
   },
 
-  {
-  title: "LangChain Learning Assistant",
-  slug: "learning-assistant",
-
-  shortDescription:
-    "AI-powered learning assistant built with LangChain and Streamlit.",
-
-  overview:
-    "An intelligent learning platform that helps users understand topics, generate quizzes, evaluate answers, and track learning progress through a multi-agent AI workflow.",
-
-  problem:
-    "Self-learning often lacks personalized guidance, structured feedback, and progress tracking, making it difficult for learners to stay engaged and measure improvement.",
-
-  solution:
-    "Developed an AI-powered learning assistant that generates explanations, creates quizzes, evaluates responses, and provides progress insights using LangChain agents and workflow orchestration.",
-
-  features: [
-    "Topic explanation generation",
-    "Quiz generation",
-    "Answer evaluation and feedback",
-    "Learning plan creation",
-    "Progress tracking dashboard",
-    "Human-in-the-loop approval workflow",
-    "Multi-agent routing system",
-  ],
-
-  challenges: [
-    "Designing agent orchestration workflows",
-    "Managing application state across interactions",
-    "Implementing dynamic request routing",
-    "Integrating tool calling and structured outputs",
-  ],
-
-  learnings: [
-    "LangChain fundamentals",
-    "Multi-agent systems",
-    "Tool calling",
-    "State management",
-    "Structured outputs with Pydantic",
-    "Human-in-the-loop workflows",
-    "Streamlit application development",
-  ],
-
-  tech: [
-    "Python",
-    "LangChain",
-    "Streamlit",
-    "OpenRouter",
-    "Qwen 3 8B",
-    "Pydantic",
-  ],
-
-  screenshots: ["/projects/langchain_learning_assistant/explain.png","/projects/langchain_learning_assistant/llaHome.png","/projects/langchain_learning_assistant/quiz.png"],
-
-  image: "/projects/langchain_learning_assistant/llaHome.png",
-
-  github: "https://github.com/kamalesh2602/Langchain_Learning_assistant",
-  live: "https://langchainlearningassistant-hnluvddvefjgzdvmnjvsuf.streamlit.app/",
-
-  featured: false,
-},
 {
   title: "CogniDesk",
   slug: "cognidesk",
