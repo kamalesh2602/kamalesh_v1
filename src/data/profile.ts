@@ -10,10 +10,10 @@ export const profile = {
   shortBio:
     "Building full-stack web applications, AI-powered systems, and products designed to balance crisp utility with rich human experiences.",
 
-  seeking:
-    {position: "Software Engineering and AI Internships",
-        line:"Open for Summer/Fall 2026"
-    },
+  seeking: {
+    position: "Full-Time Software Engineering and AI Roles",
+    line: "Open to Full-Time Opportunities"
+},
 
   location: "India",
 
