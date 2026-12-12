@@ -224,7 +224,7 @@ export const projects = [
 
     screenshots: ["/projects/wellnest/w1.jpg","/projects/wellnest/w2.jpg","/projects/wellnest/w3.jpg","/projects/wellnest/w4.jpg"],
 
-    image: "/projects/wellnest/wn1.jpg",
+    image: "/projects/wellnest/wn.png",
 
     github: "https://github.com/kamalesh2602/wellnest",
     live: "https://wellnestadl.netlify.app/",
