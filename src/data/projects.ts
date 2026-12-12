@@ -133,7 +133,7 @@ export const projects = [
   github: "https://github.com/kamalesh2602/TestForge",
   live: "https://test-forge-ebon.vercel.app/",
 
-  featured: true,
+  featured: false,
 },
   {
     title: "Workforce Management System with RAG",
