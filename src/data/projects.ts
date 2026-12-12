@@ -59,7 +59,82 @@ export const projects = [
 
     featured: true,
   },
+  {
+  title: "TestForge",
+  slug: "testforge",
 
+  shortDescription:
+    "AI-powered developer workbench for automated test generation and sandboxed code execution.",
+
+  overview:
+    "TestForge is an AI-powered developer workbench that combines static code analysis, AI-generated test cases, and sandboxed code execution. It helps developers generate, edit, and execute test cases across multiple programming languages through an integrated coding environment.",
+
+  problem:
+    "Writing comprehensive test cases manually is time-consuming, and developers often need separate tools for code editing, test generation, and execution. Testing code across multiple programming languages also introduces additional complexity.",
+
+  solution:
+    "Developed an integrated developer workbench that analyzes source code, generates editable test cases using AI, and executes code in isolated sandbox environments, providing a unified workflow for code testing and validation.",
+
+  features: [
+    "Multi-language code editor",
+    "AI-powered test case generation",
+    "Static code analysis",
+    "Editable generated test cases",
+    "Sandboxed code execution",
+    "Multi-language support (Python, Java, C, C++, JavaScript, Bash, Go, Rust, HTML)",
+    "Code formatting",
+    "Editor IntelliSense",
+    "STDIN support",
+    "File upload and download",
+    "Keyboard shortcuts",
+    "Code persistence",
+  ],
+
+  challenges: [
+    "Integrating AI-powered test generation",
+    "Designing secure sandboxed execution workflows",
+    "Supporting multiple programming languages",
+    "Integrating frontend and FastAPI backend services",
+    "Managing execution results and error handling",
+    "Implementing reliable CI/CD workflows",
+  ],
+
+  learnings: [
+    "React application architecture",
+    "FastAPI development",
+    "LLM integration",
+    "Prompt engineering",
+    "Sandboxed code execution",
+    "Static code analysis",
+    "Multi-language execution environments",
+    "Docker integration",
+    "CI/CD with GitHub Actions",
+  ],
+
+  tech: [
+    "React 19",
+    "Vite",
+    "Tailwind CSS",
+    "Monaco Editor",
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "Gemini",
+    "OpenRouter",
+    "Judge0",
+    "Docker",
+    "GitHub Actions",
+  ],
+
+  screenshots: ["/projects/testforge.png"],
+
+  image: "/projects/testforge.png",
+
+  github: "https://github.com/kamalesh2602/TestForge",
+  live: "https://test-forge-ebon.vercel.app/",
+
+  featured: true,
+},
   {
     title: "Workforce Management System with RAG",
     slug: "workforce-management-rag",
