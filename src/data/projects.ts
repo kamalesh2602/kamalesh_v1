@@ -231,6 +231,73 @@ export const projects = [
 
     featured: false,
   },
+{
+  title: "OSRA – Open-Source Repository Analyzer",
+  slug: "osra",
+
+  shortDescription:
+    "Machine learning-powered platform for analyzing and clustering open-source GitHub repositories.",
+
+  overview:
+    "OSRA (Open-Source Repository Analyzer) is a machine learning-based platform that analyzes GitHub repositories using repository metadata and activity metrics. It applies K-Means clustering to group repositories based on their characteristics, helping users explore patterns and understand similarities across open-source projects.",
+
+  problem:
+    "GitHub hosts millions of open-source repositories, making it difficult to analyze repository characteristics, identify patterns, and understand how projects differ based on activity, popularity, growth, and community engagement.",
+
+  solution:
+    "Developed a data-driven analysis pipeline that collects GitHub repository metadata, performs data preprocessing and feature engineering, and applies dimensionality reduction and K-Means clustering to identify meaningful repository groups.",
+
+  features: [
+    "GitHub repository data collection",
+    "Repository metadata analysis",
+    "Data cleaning and preprocessing",
+    "Feature engineering",
+    "Repository activity and popularity analysis",
+    "PCA-based dimensionality reduction",
+    "K-Means clustering",
+    "Clustering performance evaluation",
+    "Repository grouping and analysis",
+  ],
+
+  challenges: [
+    "Collecting and preprocessing repository metadata",
+    "Handling missing and inconsistent data",
+    "Engineering meaningful repository features",
+    "Selecting optimal clustering parameters",
+    "Evaluating clustering quality and stability",
+    "Integrating the machine learning pipeline with the application",
+  ],
+
+  learnings: [
+    "Machine learning workflows",
+    "Unsupervised learning",
+    "K-Means clustering",
+    "Principal Component Analysis (PCA)",
+    "Feature engineering",
+    "Data preprocessing",
+    "Clustering evaluation metrics",
+    "GitHub API integration",
+  ],
+
+  tech: [
+    "Python",
+    "Scikit-Learn",
+    "Pandas",
+    "NumPy",
+    "PCA",
+    "K-Means",
+    "GitHub API",
+  ],
+
+  screenshots: [],
+
+  image: "/projects/osra.png",
+
+  github: "https://github.com/kamalesh2602/OSRA---Open-Source-Repository-Analyzer",
+  live: "https://osra-v1.netlify.app/",
+
+  featured: false,
+},
 
 {
   title: "CogniDesk",
